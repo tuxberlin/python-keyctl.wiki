@@ -53,3 +53,7 @@ To open the GUI, run the installed command.
 ```
 $ keyctlgui
 ```
+
+![GUI screenshot](images/screenshot.png)
+
+
