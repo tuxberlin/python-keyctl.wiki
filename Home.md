@@ -54,6 +54,4 @@ To open the GUI, run the installed command.
 $ keyctlgui
 ```
 
-![GUI screenshot](images/screenshot.jpg)
-
-
+![GUI Screenshot](/tuxberlin/python-keyctl/wiki/images/screenshot.jpg)
